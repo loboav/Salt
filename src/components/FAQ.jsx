@@ -35,11 +35,11 @@ export default function FAQ() {
           </h2>
         </div>
 
-        <div className="faq-list">
+        <div className="faq-list animate-on-scroll">
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className={`faq-item animate-on-scroll ${activeIndex === index ? 'active' : ''}`}
+              className={`faq-item ${activeIndex === index ? 'active' : ''}`}
             >
               <button
                 className="faq-question"

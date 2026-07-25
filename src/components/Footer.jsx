@@ -1,5 +1,5 @@
-const PHONE = '+38 099 33 44 466'
-const PHONE_LINK = 'tel:+380993344466'
+const PHONE = '098 629 2260'
+const PHONE_LINK = 'tel:+380986292260'
 
 export default function Footer() {
   return (
@@ -33,11 +33,11 @@ export default function Footer() {
                   <circle cx="18" cy="18" r="18" fill="#0ea5e9" />
                   <path d="M18 8C18 8 11 16 11 21c0 3.87 3.13 7 7 7s7-3.13 7-7c0-5-7-13-7-13z" fill="white" />
                 </svg>
-                Burovik.top
+                BurExpert
               </h3>
               <p>
-                Burovik.top – професійне буріння свердловин. 10 років досвіду.
-                Надаємо повний комплекс послуг "під ключ": від підбору місця до запуску води.
+                Буріння свердловин на воду у Львові та області. Професійно, швидко та з гарантією 5 років. 
+                Надаємо повний комплекс послуг "під ключ".
               </p>
             </div>
 
@@ -69,7 +69,7 @@ export default function Footer() {
               </div>
               <div className="footer-contact-item">
                 <span className="icon">📍</span>
-                <span>м. Київ та Київська область</span>
+                <span>м. Львів та Львівська область</span>
               </div>
               <div className="footer-contact-item">
                 <span className="icon">🕒</span>

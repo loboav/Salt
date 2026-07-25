@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 
-const PHONE = '+38 099 33 44 466'
-const PHONE_LINK = 'tel:+380993344466'
+const PHONE = '098 629 2260'
+const PHONE_LINK = 'tel:+380986292260'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -35,7 +35,7 @@ export default function Navbar() {
               </linearGradient>
             </defs>
           </svg>
-          Burovik.top
+          BurExpert
         </a>
 
         <div className={`navbar-nav${menuOpen ? ' open' : ''}`}>

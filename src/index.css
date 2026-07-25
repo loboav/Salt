@@ -709,7 +709,7 @@ button {
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 24px;
   position: relative;
 }
@@ -748,7 +748,7 @@ button {
   box-shadow: var(--shadow-md);
 }
 
-.process-step:hover .process-number {
+.process-number:hover {
   background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
   color: var(--white);
   border-color: var(--primary-500);

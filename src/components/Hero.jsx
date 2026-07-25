@@ -1,4 +1,4 @@
-const PHONE_LINK = 'tel:+380993344466'
+const PHONE_LINK = 'tel:+380986292260'
 
 export default function Hero() {
   return (
@@ -6,12 +6,12 @@ export default function Hero() {
       <div className="container">
         <div className="hero-content">
           <h1>
-            Професійне буріння{' '}
-            <span className="gradient-text">свердловин на воду</span>
+            Буріння свердловин{' '}
+            <span className="gradient-text">у Львові та області</span>
           </h1>
 
           <p className="hero-description">
-            Якщо вам потрібна свердловина з найкращою якістю та ціною, ви тут! Буримо машинами та малогабаритними установками без порушення ландшафту, навіть у важкодоступних місцях.
+            Виконуємо буріння свердловин під ключ (до 120 м) за вигідними цінами та в короткі строки. Без передоплати!
           </p>
 
           <div className="hero-buttons">
@@ -33,7 +33,7 @@ export default function Hero() {
               <div className="hero-stat-label">Років досвіду</div>
             </div>
             <div>
-              <div className="hero-stat-number">3-5</div>
+              <div className="hero-stat-number">5</div>
               <div className="hero-stat-label">Років гарантії</div>
             </div>
           </div>
@@ -46,29 +46,29 @@ export default function Hero() {
                 <div className="hero-feature-item">
                   <div className="hero-feature-icon blue">💧</div>
                   <div>
-                    <h4>Безкоштовний виїзд</h4>
-                    <p>Кваліфікована консультація та перегляд ділянки безкоштовно!</p>
+                    <h4>Буріння до 120 метрів</h4>
+                    <p>Професійне буріння для забезпечення чистою водою</p>
                   </div>
                 </div>
                 <div className="hero-feature-item">
                   <div className="hero-feature-icon green">🏔️</div>
                   <div>
-                    <h4>Артезіанські свердловини</h4>
-                    <p>Багаторічний досвід буріння артезіанських свердловин</p>
+                    <h4>Безкоштовний виїзд</h4>
+                    <p>Приїжджаємо, визначаємо точку буріння та консультуємо</p>
                   </div>
                 </div>
                 <div className="hero-feature-item">
                   <div className="hero-feature-icon amber">🔧</div>
                   <div>
-                    <h4>Малогабаритні установки</h4>
-                    <p>Буріння у важкодоступних місцях без заїзду великих машин</p>
+                    <h4>Свердловина під ключ</h4>
+                    <p>Встановлюємо обладнання, запускаємо систему та пояснюємо як користуватись</p>
                   </div>
                 </div>
                 <div className="hero-feature-item">
                   <div className="hero-feature-icon red">📋</div>
                   <div>
-                    <h4>Гарантія 3-5 років</h4>
-                    <p>Максимальний цикл робіт в найкоротші терміни за цікаву ціну</p>
+                    <h4>Без передоплати</h4>
+                    <p>Офіційна гарантія 5 років та сертифіковані матеріали</p>
                   </div>
                 </div>
               </div>
