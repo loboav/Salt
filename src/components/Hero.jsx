@@ -29,7 +29,7 @@ export default function Hero() {
 
           <div className="hero-stats">
             <div>
-              <div className="hero-stat-number">10</div>
+              <div className="hero-stat-number">X X</div>
               <div className="hero-stat-label">Років досвіду</div>
             </div>
             <div>

@@ -45,7 +45,6 @@ export default function Footer() {
               <h4>Послуги</h4>
               <ul>
                 <li><a href="#services">Буріння на пісок</a></li>
-                <li><a href="#services">Артезіанські свердловини</a></li>
                 <li><a href="#services">Облаштування свердловин</a></li>
                 <li><a href="#services">Сервісне обслуговування</a></li>
               </ul>
@@ -55,7 +54,7 @@ export default function Footer() {
               <h4>Компанія</h4>
               <ul>
                 <li><a href="#hero">Головна</a></li>
-                <li><a href="#advantages">Переваги</a></li>
+                <li><a href="#guarantee">Переваги</a></li>
                 <li><a href="#process">Як ми працюємо</a></li>
                 <li><a href="#faq">FAQ</a></li>
               </ul>

@@ -27,7 +27,7 @@ export default function Advantages() {
   ]
 
   return (
-    <section className="advantages" id="advantages">
+    <section className="advantages" id="guarantee">
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">

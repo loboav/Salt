@@ -219,14 +219,17 @@ button {
   z-index: 1000;
   padding: 16px 0;
   transition: all var(--transition-base);
+  background: rgba(11, 25, 44, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .navbar.scrolled {
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  box-shadow: var(--shadow-sm);
-  padding: 10px 0;
+  padding: 12px 0;
+  background: rgba(11, 25, 44, 0.98);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .navbar .container {
@@ -246,7 +249,7 @@ button {
 }
 
 .navbar.scrolled .navbar-logo {
-  color: var(--dark-900);
+  color: var(--white);
 }
 
 .navbar-logo svg {
@@ -270,17 +273,13 @@ button {
 }
 
 .navbar.scrolled .navbar-nav a {
-  color: var(--dark-600);
+  color: rgba(255, 255, 255, 0.9);
 }
 
-.navbar-nav a:hover {
+.navbar-nav a:hover,
+.navbar.scrolled .navbar-nav a:hover {
   background: rgba(255, 255, 255, 0.15);
   color: var(--white);
-}
-
-.navbar.scrolled .navbar-nav a:hover {
-  background: var(--primary-50);
-  color: var(--primary-600);
 }
 
 .navbar-phone {
@@ -288,9 +287,8 @@ button {
   align-items: center;
   gap: 8px;
   padding: 10px 20px;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius-full);
   font-weight: 600;
   font-size: 0.95rem;
@@ -298,9 +296,29 @@ button {
   transition: all var(--transition-base);
 }
 
+.navbar-contacts {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.navbar-social:hover {
+  transform: scale(1.12);
+  filter: brightness(1.15);
+}
+
 .navbar.scrolled .navbar-phone {
   background: linear-gradient(135deg, var(--primary-500), var(--primary-700));
-  border-color: transparent;
   color: var(--white);
 }
 
