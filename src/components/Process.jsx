@@ -3,7 +3,7 @@ export default function Process() {
     {
       number: '1',
       title: 'Огляд ділянки',
-      text: 'Безкоштовно приїжджаємо, консультуємо та визначаємо точку буріння.',
+      text: 'Безкоштовно приїжджаємо, консультуємо та визначаємо точку буріння свердловини.',
     },
     {
       number: '2',
@@ -28,21 +28,24 @@ export default function Process() {
   ]
 
   return (
-    <section className="process" id="process">
+    <section className="process" id="process" aria-label="Етапи буріння свердловини під ключ">
       <div className="container">
         <div className="section-header">
           <h2 className="section-title">
             Як ми <span className="highlight">працюємо</span>
           </h2>
+          <p className="section-subtitle">
+            5 простих кроків від замовлення до чистої води у вашому домі. Після нас чисто — це наш принцип роботи.
+          </p>
         </div>
 
         <div className="process-grid">
           {steps.map((step, i) => (
-            <div className="process-step animate-on-scroll" key={i}>
-              <div className="process-number">{step.number}</div>
+            <article className="process-step animate-on-scroll" key={i}>
+              <div className="process-number" aria-label={`Крок ${step.number}`}>{step.number}</div>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
-            </div>
+            </article>
           ))}
         </div>
       </div>

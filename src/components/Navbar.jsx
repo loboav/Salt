@@ -19,6 +19,7 @@ export default function Navbar() {
   const links = [
     { href: '#services', label: 'Послуги' },
     { href: '#process', label: 'Як працюємо' },
+    { href: '#gallery', label: 'Галерея' },
     { href: '#guarantee', label: 'Гарантії' },
     { href: '#faq', label: 'FAQ' },
     { href: '#contact', label: 'Контакти' },

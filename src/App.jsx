@@ -4,6 +4,7 @@ import Hero from './components/Hero'
 import Advantages from './components/Advantages'
 import Services from './components/Services'
 import Process from './components/Process'
+import Gallery from './components/Gallery'
 import FAQ from './components/FAQ'
 import Footer from './components/Footer'
 import './App.css' // Keep Vite's basic layout reset if any, though we mostly use index.css
@@ -32,11 +33,14 @@ function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Advantages />
-      <Services />
-      <Process />
-      <FAQ />
+      <main>
+        <Hero />
+        <Advantages />
+        <Services />
+        <Process />
+        <Gallery />
+        <FAQ />
+      </main>
       <Footer />
     </>
   )
