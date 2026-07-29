@@ -2,14 +2,14 @@ export default function Gallery() {
   // Для початку використаємо заглушки (placeholders), 
   // які ви зможете замінити на реальні імена файлів з папки public/gallery/
   const photos = [
-    { id: 1, src: '/gallery/image.webp', alt: 'Процес буріння свердловини 1' },
-    { id: 2, src: '/gallery/image (1).webp', alt: 'Процес буріння свердловини 2' },
-    { id: 3, src: '/gallery/image (2).webp', alt: 'Облаштування свердловини' },
-    { id: 4, src: '/gallery/image (3).webp', alt: 'Встановлення насоса' },
-    { id: 5, src: '/gallery/image (4).webp', alt: 'Результат роботи' },
-    { id: 6, src: '/gallery/image (5).webp', alt: 'Чиста вода' },
-    { id: 7, src: '/gallery/image (6).webp', alt: 'Техніка в роботі' },
-    { id: 8, src: '/gallery/image (7).webp', alt: 'Наша команда' },
+    { id: 1, src: '/gallery/image.webp', alt: 'Бурова установка та обсадні труби' },
+    { id: 2, src: '/gallery/image (1).webp', alt: 'Процес буріння свердловини' },
+    { id: 3, src: '/gallery/image (2).webp', alt: 'Монтаж гідроакумулятора' },
+    { id: 4, src: '/gallery/image (3).webp', alt: 'Робота малогабаритної установки' },
+    { id: 5, src: '/gallery/image (4).webp', alt: 'Бурова бригада в роботі' },
+    { id: 6, src: '/gallery/image (5).webp', alt: 'Буріння біля приватного будинку' },
+    { id: 7, src: '/gallery/image (6).webp', alt: 'Бурові роботи на ділянці' },
+    { id: 8, src: '/gallery/image (7).webp', alt: 'Облаштування автоматики свердловини' },
   ];
 
   return (
